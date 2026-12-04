@@ -46,8 +46,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/vedanttighare24/DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/vedanttighare24/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Queue
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/vedanttighare24/DSA/tree/master/0387-first-unique-character-in-a-string) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/vedanttighare24/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
