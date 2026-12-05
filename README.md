@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/vedanttighare24/DSA/tree/master/0387-first-unique-character-in-a-string) |
+| [0392-is-subsequence](https://github.com/vedanttighare24/DSA/tree/master/0392-is-subsequence) |
 | [3884-first-matching-character-from-both-ends](https://github.com/vedanttighare24/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Queue
 |  |
@@ -54,5 +55,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0392-is-subsequence](https://github.com/vedanttighare24/DSA/tree/master/0392-is-subsequence) |
 | [3884-first-matching-character-from-both-ends](https://github.com/vedanttighare24/DSA/tree/master/3884-first-matching-character-from-both-ends) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/vedanttighare24/DSA/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
